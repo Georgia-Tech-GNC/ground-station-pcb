@@ -14290,7 +14290,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LM73100RPWR:IC_LM73100RPWR"
+		(property "Footprint" "footprints:IC_LM73100RPWR"
 			(at 270.51 180.34 0)
 			(hide yes)
 			(show_name no)
