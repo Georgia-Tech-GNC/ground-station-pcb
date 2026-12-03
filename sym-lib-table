@@ -5,4 +5,5 @@
 	(lib (name "TPS2121") (type "KiCad") (uri "${KIPRJMOD}/local_lib/symbols/2026-11-05_00-58-13.kicad_sym") (options "") (descr ""))
 	(lib (name "INA220") (type "KiCad") (uri "${KIPRJMOD}/local_lib/symbols/2026-11-06_01-55-56.kicad_sym") (options "") (descr ""))
 	(lib (name "NEO-F9P") (type "KiCad") (uri "${KIPRJMOD}/local_lib/symbols/2026-11-08_20-08-17.kicad_sym") (options "") (descr ""))
+	(lib (name "LM73100RPWR") (type "KiCad") (uri "${KIPRJMOD}/local_lib/symbols/LM73100RPWR.kicad_sym") (options "") (descr ""))
 )

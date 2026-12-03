@@ -720,7 +720,7 @@
       "default_text_size": 50.0,
       "default_wire_thickness": 6.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 2,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -771,7 +771,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "J2-5,U1-5,C2-19,D1-3,#PWR4-57,L1-2,USB1,R3-19,#FLG1-5",
+    "used_designators": "#FLG1-5,R3-25,USB1,L1-2,#PWR1,#PWR4-68,D1-3,C2-21,U1-6,J2-5",
     "variants": []
   },
   "sheets": [
